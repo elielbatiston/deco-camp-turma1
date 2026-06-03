@@ -1,0 +1,25 @@
+#:schema node_modules/@deco/workers-runtime/config-schema.json
+name = "new-eliel-mcp-ceps"
+main = "main.ts"
+compatibility_date = "2025-06-17"
+compatibility_flags = [ "nodejs_compat" ]
+scope = "/users/0c1eda6c-686e-4754-8856-07e37f6122cb"
+
+[assets]
+directory = "./view-build"
+binding = "ASSETS"
+
+[deco]
+workspace = "/users/0c1eda6c-686e-4754-8856-07e37f6122cb"
+bindings = []
+enable_workflows = true
+local = false
+
+[[migrations]]
+tag = "v1"
+new_classes = [ "Workflow" ]
+
+[durable_objects]
+[[durable_objects.bindings]]
+name = "DECO_CHAT_WORKFLOW_DO"
+class_name = "Workflow"

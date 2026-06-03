@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "eliel-mcp-ceps": {
+      "type": "http",
+      "url": "https://localhost-72741fcb.deco.host/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "new-eliel-mcp-ceps": {
+      "type": "http",
+      "url": "https://localhost-1eb612a2.deco.host/mcp"
+    }
+  }
+}
